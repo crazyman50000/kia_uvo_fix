@@ -46,7 +46,7 @@ setup(
     },
     test_suite="tests",
     tests_require=test_requirements,
-    url="https://github.com/Hyundai-Kia-Connect/hyundai_kia_connect_api",
+    url="url="https://github.com/crazyman50000/kia_uvo_fix"",
     version="3.44.5",
     zip_safe=False,
 )
